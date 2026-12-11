@@ -1,4 +1,3 @@
-```markdown
 # Super Trunfo — Tarot & Ordem Paranormal
 
 Jogo de **Super Trunfo** interativo no terminal desenvolvido em **Python**, com modos **Single Player** (contra a máquina) e **Multiplayer** local, dois baralhos temáticos e ranking persistente em arquivo de texto.
@@ -34,8 +33,6 @@ Este projeto implementa uma partida de Super Trunfo em linha de comando utilizan
 1. Clone este repositório:
    ```bash
    git clone [https://github.com/laisshoga/super-trunfo.git](https://github.com/laisshoga/super-trunfo.git)
-
-```
 
 2. Entre na pasta do projeto:
 ```bash
